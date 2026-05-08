@@ -1,0 +1,12 @@
+{
+  "name": "js-ts-toolkit",
+  "version": "1.0.0",
+  "description": "- Deep Clone\r - Debounce Function\r - Fetch Wrapper\r - groupBy Function",
+  "main": "toolkit.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
